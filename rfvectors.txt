@@ -1,1 +1,1 @@
-RFVUPD1|1.6.53|525b0a4f9870a36061a9a11c98a54c55b1d79a1420bcc767100d5ad281cc84ce|https://github.com/rafaelhernandofranco-dot/updates/releases/download/rfvectors-v1.6.53/RF_VEKTRA_SYSTEM_SUITE_1.6.53.zip|VEKTRA 1.6.53: mejoras y correcciones (HELP > Novedades)
+RFVUPD1|1.6.54|3543ab88e6908494825f463036025526e7bc8bca02d976e6b03e0483d72a0743|https://github.com/rafaelhernandofranco-dot/updates/releases/download/rfvectors-v1.6.54/RF_VEKTRA_SYSTEM_SUITE_1.6.54.zip|VEKTRA 1.6.54: mejoras y correcciones (HELP > Novedades)
