@@ -1,1 +1,1 @@
-RFVUPD1|1.6.79|82d10a9701204447b074fb6e65c4c726df7125728091fbb6d20034beb226cd4c|https://github.com/rafaelhernandofranco-dot/updates/releases/download/rfvectors-windows/RF_VEKTRA_SYSTEM_SUITE_1.6.79_Setup.exe|Mejoras y correcciones
+RFVUPD1|1.6.80|39e0ea15ed99d7d049f8ab5ce6e693aa562135a34abd46ff61f97232fa3ef495|https://github.com/rafaelhernandofranco-dot/updates/releases/download/rfvectors-windows/RF_VEKTRA_SYSTEM_SUITE_1.6.80_Setup.exe|Mejoras y correcciones
